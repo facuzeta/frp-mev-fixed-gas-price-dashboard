@@ -1,6 +1,6 @@
 # MEV in fixed gas price blockchains: dashboard
 
-A web dashboard that tracks cyclic arbitrage MEV on **Terra Classic** and **Osmosis**, two Cosmos chains with a fixed gas price. Built during the Flashbots MEV research fellowship ([FRP-21](https://github.com/flashbots/mev-research/blob/main/FRPs/completed/FRP-21.md)), as a companion to the paper [MEV in fixed gas price blockchains: Terra Classic as a case of study](https://arxiv.org/abs/2303.04242).
+A web dashboard that tracks cyclic arbitrage MEV on **Terra Classic** and **Osmosis**, two Cosmos chains with a fixed gas price. Built during the Flashbots MEV research fellowship ([FRP-21](https://github.com/flashbots/mev-research/blob/main/FRPs/completed/FRP-21.md)), as a companion to the paper [MEV in fixed gas price blockchains: Terra Classic as a case of study](https://arxiv.org/abs/2303.04242). Talk: [FRP 21: MEV in Fixed Gas Price Blockchains](https://www.youtube.com/watch?v=QCKbSYG7fz0).
 
 ## How it works
 
